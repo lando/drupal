@@ -1,7 +1,7 @@
 {
   "name": "@lando/drupal",
   "description": "A Lando plugin that provides a tight integration with Drupal.",
-  "version": "1.15.0",
+  "version": "1.15.1",
   "author": "Mike Pirog @pirog",
   "license": "MIT",
   "repository": "lando/drupal",
