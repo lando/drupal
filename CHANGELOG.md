@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated supported PHP version range to 8.6+
+
 ## v1.15.1 - [December 12, 2026](https://github.com/lando/drupal/releases/tag/v1.15.1)
 
 * Fixed MySQL 8.2+ startup failure by replacing removed `expire_logs_days` with `binlog_expire_logs_seconds` [#186](https://github.com/lando/drupal/issues/186)
