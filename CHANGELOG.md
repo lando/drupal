@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.15.2 - [December 19, 2026](https://github.com/lando/drupal/releases/tag/v1.15.2)
+
 * Updated to [@lando/php@1.13.1](https://github.com/lando/php/releases/tag/v1.13.1)
 * Updated supported PHP version range to 8.6+
 
